@@ -61,6 +61,8 @@ Edit and verify the local code, commit the intended files and push the deployed 
 
 ## Deployment checks
 
+Preparation verified locally: all **40 automated tests passed** after the hosting-related changes. A clean Git export was opened separately, with no prepared training CSVs or virtual environment inside it. The model checksum check, sample predictions, Streamlit entry page and model-report page all passed from that export.
+
 Before calling the deployment complete, check the public site in a browser: submit a review, upload the demonstration CSV, inspect its chart and download the results. Also confirm the model report shows the recorded test scores.
 
 Official guide: https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy
