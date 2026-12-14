@@ -1,0 +1,12 @@
+.venv/
+.venv-bootstrap/
+__pycache__/
+*.pyc
+*.log
+data/raw/
+data/train.csv
+data/validation.csv
+data/test.csv
+tmp/
+test-results/
+.streamlit/secrets.toml

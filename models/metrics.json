@@ -1,0 +1,166 @@
+{
+  "trained_at": "2026-12-14T04:19:27.948337+00:00",
+  "algorithm": "TF-IDF (words + two-word phrases) + Logistic Regression",
+  "sklearn_version": "1.9.0",
+  "selected_C": 2.0,
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "train_rows": 92596,
+  "validation_rows": 1741,
+  "test_rows": 1667,
+  "candidates": [
+    {
+      "C": 0.5,
+      "validation_accuracy": 0.6553704767375071,
+      "validation_macro_f1": 0.6549782867322932
+    },
+    {
+      "C": 2.0,
+      "validation_accuracy": 0.6599655370476738,
+      "validation_macro_f1": 0.6596651640037913
+    },
+    {
+      "C": 4.0,
+      "validation_accuracy": 0.6502010338885698,
+      "validation_macro_f1": 0.6497537792374475
+    }
+  ],
+  "test": {
+    "accuracy": 0.6736652669466107,
+    "macro_f1": 0.67310791728584,
+    "per_class": {
+      "negative": {
+        "precision": 0.6845238095238095,
+        "recall": 0.6160714285714286,
+        "f1-score": 0.6484962406015038,
+        "support": 560.0
+      },
+      "neutral": {
+        "precision": 0.6251968503937008,
+        "recall": 0.7861386138613862,
+        "f1-score": 0.6964912280701754,
+        "support": 505.0
+      },
+      "positive": {
+        "precision": 0.7215909090909091,
+        "recall": 0.632890365448505,
+        "f1-score": 0.6743362831858407,
+        "support": 602.0
+      },
+      "accuracy": 0.6736652669466107,
+      "macro avg": {
+        "precision": 0.6771038563361399,
+        "recall": 0.6783668026271066,
+        "f1-score": 0.67310791728584,
+        "support": 1667.0
+      },
+      "weighted avg": {
+        "precision": 0.6799372945740129,
+        "recall": 0.6736652669466107,
+        "f1-score": 0.6723673709599022,
+        "support": 1667.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        345,
+        121,
+        94
+      ],
+      [
+        55,
+        397,
+        53
+      ],
+      [
+        104,
+        117,
+        381
+      ]
+    ]
+  },
+  "majority_baseline_accuracy": 0.30293941211757647,
+  "majority_baseline_macro_f1": 0.15500306936771024,
+  "top_learned_terms": {
+    "negative": [
+      "sucked",
+      "hate",
+      "unfortunately",
+      "horrible",
+      "worst",
+      "sucks",
+      "terrible",
+      "disappointed",
+      "rude",
+      "awful"
+    ],
+    "neutral": [
+      "good or",
+      "was at",
+      "to expect",
+      "decided",
+      "review",
+      "are they",
+      "had never",
+      "was my",
+      "or bad",
+      "for good"
+    ],
+    "positive": [
+      "great",
+      "nice",
+      "amazing",
+      "love",
+      "good",
+      "awesome",
+      "loved",
+      "delicious",
+      "excited",
+      "not bad"
+    ]
+  },
+  "training_seconds": 68.9,
+  "model_sha256": "f38038b0a5a2ca78715909618cbe2578e43acc2fca0706856d280384e00b24ff",
+  "dataset": {
+    "dataset": "DynaSent v1.1 (Rounds 1 and 2)",
+    "revision": "707b6208978bfe7ff251a0c3263c9f0552c27b48",
+    "download_url": "https://raw.githubusercontent.com/cgpotts/dynasent/707b6208978bfe7ff251a0c3263c9f0552c27b48/dynasent-v1.1.zip",
+    "sha256": "33001cf394618aa38f9530c43ca87072b92f5ee609a02afa2d168d25560cedfd",
+    "splits": {
+      "train": {
+        "rows": 92596,
+        "removed": 957,
+        "labels": {
+          "neutral": 46898,
+          "positive": 27195,
+          "negative": 18503
+        }
+      },
+      "validation": {
+        "rows": 1741,
+        "removed": 2579,
+        "labels": {
+          "positive": 610,
+          "negative": 583,
+          "neutral": 548
+        }
+      },
+      "test": {
+        "rows": 1667,
+        "removed": 2653,
+        "labels": {
+          "positive": 602,
+          "negative": 560,
+          "neutral": 505
+        }
+      }
+    },
+    "labels": "Human majority labels; mixed/no-majority examples excluded.",
+    "preparation": "Official splits retained; duplicate text and cross-split review groups removed.",
+    "source": "https://github.com/cgpotts/dynasent",
+    "license": "Dataset: CC BY 4.0 per upstream README. See DATA_SOURCE.md."
+  }
+}

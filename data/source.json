@@ -1,0 +1,39 @@
+{
+  "dataset": "DynaSent v1.1 (Rounds 1 and 2)",
+  "revision": "707b6208978bfe7ff251a0c3263c9f0552c27b48",
+  "download_url": "https://raw.githubusercontent.com/cgpotts/dynasent/707b6208978bfe7ff251a0c3263c9f0552c27b48/dynasent-v1.1.zip",
+  "sha256": "33001cf394618aa38f9530c43ca87072b92f5ee609a02afa2d168d25560cedfd",
+  "splits": {
+    "train": {
+      "rows": 92596,
+      "removed": 957,
+      "labels": {
+        "neutral": 46898,
+        "positive": 27195,
+        "negative": 18503
+      }
+    },
+    "validation": {
+      "rows": 1741,
+      "removed": 2579,
+      "labels": {
+        "positive": 610,
+        "negative": 583,
+        "neutral": 548
+      }
+    },
+    "test": {
+      "rows": 1667,
+      "removed": 2653,
+      "labels": {
+        "positive": 602,
+        "negative": 560,
+        "neutral": 505
+      }
+    }
+  },
+  "labels": "Human majority labels; mixed/no-majority examples excluded.",
+  "preparation": "Official splits retained; duplicate text and cross-split review groups removed.",
+  "source": "https://github.com/cgpotts/dynasent",
+  "license": "Dataset: CC BY 4.0 per upstream README. See DATA_SOURCE.md."
+}

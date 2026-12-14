@@ -1,0 +1,16 @@
+<style>
+  .stApp { background: #f7f9fd; }
+  .block-container { max-width: 1180px; padding-top: 2.6rem; padding-bottom: 2rem; }
+  [data-testid="stSidebar"] { background: #ffffff; border-right: 1px solid #e1e8f5; }
+  [data-testid="stSidebar"] > div:first-child { padding-top: 2rem; }
+  .app-brand { font-size: 1.3rem; font-weight: 750; color: #14233d; letter-spacing: -.5px; margin-bottom: .5rem; }
+  .app-brand span { color: #2563eb; }
+  h1 { letter-spacing: -1.4px; font-weight: 750 !important; }
+  h2, h3 { letter-spacing: -.4px; }
+  [data-testid="stVerticalBlockBorderWrapper"] { background: white; border-radius: 14px; }
+  [data-testid="stMetric"] { background: white; border: 1px solid #e0e8f6; border-radius: 12px; padding: 16px 18px; }
+  [data-testid="stCaptionContainer"] { color: #52627a; opacity: 1; }
+  [data-testid="stTextArea"] textarea { background: #fbfcff; line-height: 1.7; }
+  .stButton button, .stDownloadButton button, .stFormSubmitButton button { border-radius: 9px; }
+  @media (max-width: 640px) { .block-container { padding: 1.2rem 1rem; } h1 { font-size: 2rem !important; } }
+</style>
